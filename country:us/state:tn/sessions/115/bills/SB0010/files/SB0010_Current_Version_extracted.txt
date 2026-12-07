@@ -1,0 +1,327 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+
+================================================================================
+
+HOUSE BILL 10
+By Behn
+SENATE BILL 10
+By Oliver
+AN ACT to amend Tennessee Code Annotated, Title 57
+and Title 67, relative to taxation.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. This act is known and may be cited as the "Ending the Grocery Tax by
+Closing Corporate Loopholes Act."
+SECTION 2. Tennessee Code Annotated, Section 67-6-228(a), is amended by deleting
+the subsection and substituting instead the following:
+(a) Notwithstanding this chapter to the contrary, except as otherwise provided in
+subsection (b), the retail sale of food and food ingredients shall not be taxed.
+SECTION 3. Tennessee Code Annotated, Section 67-6-103(c)(2), is amended by
+deleting the following language:
+Revenue generated from one-half percent (0.5%) of the tax rate provided in § 67-6-228
+shall continue to be deposited in the state general fund and earmarked for education
+purposes in kindergarten through grade twelve (K-12) regardless of whether the tax rate
+provided in § 67-6-228 is reduced below six percent (6%).
+SECTION 4. Tennessee Code Annotated, Section 67-6-103(u), is amended by deleting
+the subsection and substituting instead the following:
+(u) Notwithstanding the allocations provided for in subsection (a), there must be
+allocated and distributed to the counties and municipalities an amount substantially
+equal to the amount that would have been allocated to the counties and municipalities
+under subdivision (a)(3) but for the exemption from sales tax applicable to the retail sale
+of food and food ingredients. The allocation provided in this subsection (u) must be
+SB0010
+000209
+- 1 -
+
+based on the reporting of exempt sales of food and food ingredients and any other data
+or information the commissioner deems relevant.
+SECTION 5. Tennessee Code Annotated, Section 67-6-329(a), is amended by adding
+the following as a new, appropriately designated subdivision:
+( ) Food and food ingredients;
+SECTION 6. Tennessee Code Annotated, Section 67-6-329(a)(18), is amended by
+deleting the language "or food and food ingredients".
+SECTION 7. Tennessee Code Annotated, Section 67-6-229, is amended by deleting the
+language "food and food ingredients or".
+SECTION 8. Tennessee Code Annotated, Section 67-6-702(a)(1), is amended by
+deleting subdivisions (B) and (C) and redesignating subdivision (a)(1)(A) as subdivision (a)(1).
+SECTION 9. Tennessee Code Annotated, Section 57-3-802(1), is amended by deleting
+the language "that derives at least twenty percent (20%) of its sales taxable sales from the retail
+sale of food and food ingredients for human consumption taxed at the rate provided in § 67-6-
+228(a)" and substituting instead the language "that derives at least twenty percent (20%) of its
+sales from the retail sale of food and food ingredients for human consumption".
+SECTION 10. Tennessee Code Annotated, Section 57-3-806(d)(1), is amended by
+deleting the language "must maintain a minimum of twenty percent (20%) of the licensee's sales
+taxable sales from the retail sale of food and food ingredients for human consumption taxed at
+the rate provided in § 67-6-228(a)" and substituting instead the language "must maintain a
+minimum of twenty percent (20%) of the licensee's sales from the retail sale of food and food
+ingredients for human consumption".
+SECTION 11. Tennessee Code Annotated, Title 67, Chapter 4, is amended by adding
+the following as a new part:
+67-4-3301. Short title.
+- 2 - 000209
+
+This part is known and may be cited as the "Worldwide Combined Reporting
+Act."
+67-4-3302. Part definitions.
+As used in this part:
+(1) "Captive insurer" means an insurance company that is:
+(A) Owned or controlled by another member of the unitary group;
+and
+(B) Used to insure risks of the parent organization or an affiliated
+company;
+(2) "Combined group" means the group of all persons that must file a
+combined return as required by § 67-4-3304;
+(3) "Combined return" means a tax return required to be filed for the
+combined group containing information as provided in this part or required by the
+department;
+(4) "Corporation" means an organization of any kind treated as a
+corporation for tax purposes under the laws of this state, wherever located, which
+if it were doing business in this state would be a taxpayer;
+(5) "Internal Revenue Code" means Title 26 of the United States Code,
+and amendments thereto, without regard to application of federal treaties unless
+expressly made applicable to states of the United States;
+(6) "Partnership" means an organization of any kind treated as a
+partnership for tax purposes under the laws of this state;
+(7) "Person":
+(A) Means an individual, firm, partnership, general partner of a
+partnership, limited liability company, registered limited liability
+- 3 - 000209
+
+partnership, foreign limited liability partnership, association, corporation,
+company, syndicate, estate, trust, business trust, trustee, trustee in
+bankruptcy, receiver, executor, administrator, assignee, or business entity
+or organization of any kind; and
+(B) Includes a combined group;
+(8) "Taxable income" excludes any deductions permitted by § 250 of the
+Internal Revenue Code (26 U.S.C. § 250) addressing foreign-derived intangible
+income and global intangible low-taxed income;
+(9) "Taxpayer" means a person subject to a tax imposed by this chapter,
+a combined group subject to that tax, or the corporate members of the combined
+group subject to that tax;
+(10) "Unitary business":
+(A) Means a single economic enterprise made up either of
+separate parts of a single business entity or of a commonly controlled
+group of business entities that are sufficiently interdependent, integrated,
+and interrelated through their activities so as to provide a synergy and
+mutual benefit that produces a sharing or exchange of value among them
+and a significant flow of value to the separate parts; and
+(B) Includes that part of the business that is conducted by a
+person through the taxpayer's interest in a partnership, whether the
+interest in that partnership is held directly or indirectly through a series of
+partnerships or other pass-through entities; and
+(11) "United States" means the fifty (50) states of the United States, the
+District of Columbia, and United States' territories and possessions.
+67-4-3303. Application of worldwide combined reporting.
+- 4 - 000209
+
+(a) The worldwide combined reporting method described in this part is required
+for any unitary business with a member that:
+(1) In the business's securities law filings with government regulators,
+reports more than one billion dollars ($1,000,000,000) in gross revenues for the
+consolidated group;
+(2) Is subject to the federal corporate alternative minimum tax imposed
+by § 55 of the Internal Revenue Code (26 U.S.C. § 55), as amended by Public
+Law 117-169; or
+(3) Is in scope under Article 1.1 of the Global Anti-Base Erosion Model
+Rules (Pillar Two) of the Inclusive Framework on Base Erosion and Profit Shifting
+(BEPS) adopted in 2021 by the Organization for Economic Co-operation and
+Development (OECD).
+(b) A taxpayer not subject to the worldwide combined reporting method by
+application of subsection (a) may elect to become subject to this method for a minimum
+of ten (10) consecutive years as determined by rules promulgated by the department.
+(c) For all taxpayers not subject to the worldwide combined reporting method
+under subsection (a) or (b), fifty percent (50%) of the income described in Internal
+Revenue Code § 951A (26 U.S.C. § 951A) must be apportioned to the United States as
+income of the water's edge group. The apportionment factors of the controlled foreign
+corporations nominally earning such income must not be included in the apportionment
+formula.
+(d) Any matter left to the discretion of the commissioner under this part must be
+treated as a mixed question of law and fact. The commissioner's decision must be
+treated as a mixed finding of law and fact that must be accorded substantial deference
+by any tribunal or court of law in this state.
+- 5 - 000209
+
+67-4-3304. Filing requirements – Joint and several liability.
+(a)
+(1) Each person, including each corporation, wherever incorporated or
+domiciled, that is a member of a unitary business shall file a combined return as
+a combined group. That return must include the income and apportionment
+factors, determined under §§ 67-4-3305 and 67-4-3306, and other information
+required by the department for all members of the combined group wherever
+located or doing business.
+(2) The combined return must be filed under the name and federal
+employer identification number of the parent corporation if the parent is a
+member of the combined group. If there is no parent corporation, or if the parent
+is not a group member, then the members of the combined group shall choose a
+member to file the return. The filing member must remain the same in
+subsequent years unless the filing member is no longer the parent corporation or
+is no longer a member of the combined group. The return must be signed by a
+responsible officer of the filing member on behalf of the combined group
+members. Members of the combined group are jointly and severally liable for the
+tax liability of the combined group included in the combined return.
+(3) Notwithstanding any other law to the contrary, a combined return
+must include the income and apportionment factors of any captive insurers that
+are part of the unitary business.
+(b)
+(1) The department, by rule, may require that the combined return
+include the income and associated apportionment factors of persons that are not
+included pursuant to subsection (a), but that are members of a unitary business,
+- 6 - 000209
+
+in order to reflect proper apportionment of income of the entire unitary business.
+Authority to require combination by rule under this subsection (b) includes
+authority to require combination of the income and associated apportionment
+factors of persons that are not subject to taxation under this chapter, or would not
+be subject to taxation under this chapter if doing business in this state.
+(2) If the department determines that the reported income or loss of a
+taxpayer engaged in a unitary business with a person not included pursuant to
+subsection (a) represents an avoidance or evasion of tax or an unfair
+representation of business activity in the state by such taxpayer, then the
+department may, on a case-by-case basis, require all or part of the income and
+associated apportionment factors of such person be included in the taxpayer's
+combined return.
+(3) With respect to inclusion of associated apportionment factors
+pursuant to this subsection (b), the department may require the exclusion of one
+(1) or more of the factors, the inclusion of one (1) or more additional factors that
+will fairly represent the taxpayer's business activity in this state, or the
+employment of any other method to effectuate a proper reflection of the total
+amount of income subject to apportionment and an equitable allocation and
+apportionment of the taxpayer's income.
+67-4-3305. Determination of combined group income subject to tax.
+(a) A combined group shall calculate its taxable income pursuant to this part as
+provided in this section.
+(b) The total combined group income or loss, before net operating loss
+deduction, is to be determined as follows:
+- 7 - 000209
+
+(1) Each member of the combined group must determine the member's
+separate income or loss, before net operating loss deduction, as follows:
+(A) For a member incorporated in the United States, or included
+in a consolidated federal corporate income tax return, the member's
+income or loss is the taxable income for the member under the Internal
+Revenue Code, on a separate entity basis, after making appropriate
+adjustments under this chapter;
+(B) All income of the unitary business must be combined even if,
+considered separately, some of the income of the unitary business is
+subject to some other tax. If any member of the unitary business is
+subject to a net income tax or a tax measured by net income under some
+other law of this state, then such tax liability is a credit against any tax
+liability as a result of this part; and
+(C) For any member not included in subdivision (b)(1)(A):
+(i) The member's income or loss is determined from a
+profit and loss statement prepared for that member on a separate
+entity basis in the currency in which its books of account are
+regularly maintained; provided, that the profit and loss statement
+is subject to an independent audit, adjusted to conform the
+statement to the accounting principles generally accepted in the
+United States for the preparation of such statements and further
+modified to take into account any book-tax adjustments necessary
+to reflect federal and state tax law. Income or loss so computed
+includes all income wherever derived and is not limited to items of
+United States source income or effectively connected income
+- 8 - 000209
+
+within the meaning of the Internal Revenue Code. Items of
+income, expense, gain, or loss, and related apportionment factors
+that are denominated in a foreign currency must also be translated
+into United States dollars on a reasonable basis consistently
+applied year-to-year and entity-by-entity. Unrealized foreign
+currency gains and losses are not recognized. Income
+apportioned to this state is to be expressed in United States
+dollars;
+(ii) In lieu of the procedures set forth in subdivision
+(b)(1)(C)(i) or in any case where it is necessary to fairly and
+consistently reflect the income or loss and apportionment factors
+of foreign operations included in the unitary business, the
+department may provide for other procedures to reasonably
+approximate the income or loss and apportionment factors of
+members with foreign operations; and
+(iii) Any member that is subject to calculating income for
+the following purposes shall report the member's income or loss
+as determined by one (1) of the following tax systems to the
+department, and the department by rule may require that such
+information be used in calculating income for purposes of this
+section:
+(a) Section 55 of the Internal Revenue Code (26
+U.S.C. § 55), as amended by Public Law 117-169,
+regarding the corporate alternative minimum tax;
+- 9 - 000209
+
+(b) Organization for Economic Co-operation and
+Development's Pillar One or Two tax rules; or
+(c) A system of tax substantially similar to those
+described in subdivisions (b)(1)(C)(iii)(a) and (b); and
+(2)
+(A) Unless otherwise provided by this part or by rule, income or
+loss of a member as determined under subdivision (b)(1) is combined,
+eliminating items of income, expense, gain, and loss from transactions
+between members of the combined group, applying the consolidated filing
+rules under Internal Revenue Code and agency regulations as if the
+combined group was a consolidated filing group;
+(B) Dividends paid by one (1) member of the combined group to
+another member are excluded from that member's income to the extent
+those dividends are paid out of the earnings and profits of the unitary
+business included in the combined report in the current or an earlier year;
+(C) Deemed transfers between members of a combined group
+that partially reflect income of the unitary group, such as those described
+in Internal Revenue Code §§ 951 and 951A (26 U.S.C. §§ 951 and 951A),
+are excluded; and
+(D) A charitable expense incurred by a member of a combined
+group, to the extent allowable as a deduction pursuant to Internal
+Revenue Code § 170 (26 U.S.C. § 170), is subtracted first from the
+apportionable income of the combined group subject to the income
+limitations of that section applied to the entire apportionable income of the
+- 10 - 000209
+
+group, and any excess may be carried over as provided in § 170, subject
+to limitations in that section.
+67-4-3306. Allocation and apportionment.
+(a) This section determines how income or loss, or items making up income or
+loss, are allocated and apportioned to this state under this part.
+(b)
+(1) The combined group apportionment factor is a percentage where the
+numerator of the factor includes amounts sourced to the state for the combined
+group's unitary business, regardless of the separate entity to which those factors
+may be attributed, and the denominator of the factor includes amounts
+associated with the combined group's unitary business wherever located.
+(2) All income and factors of a combined group must have their income
+and factors combined even if the state has a special apportionment regime for
+any particular entity if considered separately. A taxpayer may use the special
+apportionment regime for a particular entity with permission of the department if
+the taxpayer demonstrates by clear and convincing evidence that failure to use
+the special formula will result in an unfair representation of income produced in
+this state.
+(3) If any information pertinent to apportionment is disclosed as part of
+some other regulatory regime, then that information must be disclosed to the
+department. Such apportionment information may be used in any apportionment
+calculations by the taxpayer or may be required to be used by the department by
+rule or other guidance. For purposes of this subdivision (b)(3), "other regulatory
+regime" includes disclosures for financial reporting purposes or securities law
+- 11 - 000209
+
+purposes, including Financial Accounting Standards Board and Statement of
+Financial Account Standards No. 131 relating to reporting by geographic area.
+(c) The separate entity apportionment factor for a member of the combined
+group is a percentage where the numerator of the factor includes amounts sourced to
+the state for the member, and the denominator of the factor includes amounts
+associated with the combined group's unitary business wherever located.
+(d) If a member of a combined group holds a partnership interest from which it
+derives apportionable income, then the share of the partnership's apportionment factor
+to be included in the apportionment factor of the group is determined by multiplying the
+partnership's factor by a ratio the numerator of which is the amount of the partnership's
+apportionable income properly included in the member's income, whether received
+directly or indirectly, and including any guaranteed payments, and the denominator of
+which is the amount of the partnership's total apportionable income. If a member of the
+combined group directly or indirectly receives an allocation of a partnership tax item,
+such as an item of loss or expense, so that it is not possible to determine the member's
+share of apportionable income, then the department may provide rules for inclusion of
+particular partnership factors, or portions of factors, in the combined group's factors.
+SECTION 12. The headings in this act are for reference purposes only and do not
+constitute a part of the law enacted by this act. However, the Tennessee Code Commission is
+requested to include the headings in a compilation or publication containing this act.
+SECTION 13. For purposes of promulgating rules, this act takes effect upon becoming a
+law, the public welfare requiring it. For all other purposes, this act takes effect January 1, 2028,
+the public welfare requiring it.
+- 12 - 000209
