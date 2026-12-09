@@ -1,0 +1,32 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+
+================================================================================
+
+<BillNo> <Sponsor>
+HOUSE BILL 33
+By McCalmon
+AN ACT to amend Tennessee Code Annotated, Title 38
+and Title 39, relative to retired law enforcement
+officers.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Section 38-8-116, is amended by deleting
+subdivision (c)(1)(A) and substituting:
+(A) As used in this subsection (c), "retired law enforcement officer" means a full-
+time police officer, part-time police officer, temporary police officer, reserve police officer,
+or auxiliary police officer who is a qualified retired law enforcement officer under 18
+U.S.C. § 926C(c), or a retired correctional officer previously employed by the department
+of correction or a retired inmate relations coordinator previously employed by the
+department of correction.
+SECTION 2. Tennessee Code Annotated, Section 38-8-123(a), is amended by
+designating the current language as subdivision (a)(1) and adding the following subdivision
+(a)(2):
+(2) As used in this section, "retired officer" means a full-time police officer, part-
+time police officer, temporary police officer, reserve police officer, or auxiliary police
+officer who is a qualified retired law enforcement officer under 18 U.S.C. § 926C(c).
+SECTION 3. This act takes effect upon becoming a law, the public welfare requiring it.
+HB0033
+000459
+- 1 -

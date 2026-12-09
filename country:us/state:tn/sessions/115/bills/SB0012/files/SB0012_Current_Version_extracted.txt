@@ -1,0 +1,22 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+
+================================================================================
+
+<BillNo> <Sponsor>
+SENATE BILL 12
+By Gardenhire
+AN ACT to amend Tennessee Code Annotated, Title 49,
+relative to educators.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Section 49-3-104, is amended by deleting
+subdivision (11) and substituting instead the following:
+(11) "Existing educator" means an individual who is evaluated pursuant to § 49-
+1-302(d)(2) and who spends at least fifty percent (50%) of the school year providing
+classroom instruction to students at school sites;
+SECTION 2. This act takes effect July 1, 2027, the public welfare requiring it.
+SB0012
+000400
+- 1 -
