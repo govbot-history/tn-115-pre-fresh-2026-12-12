@@ -41,6 +41,30 @@
       "_processing": {
         "log_file_created": "2026-12-08T16:59:45Z"
       }
+    },
+    {
+      "description": "Sponsor(s) Added.",
+      "date": "2026-12-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "sponsorship"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T21:10:13Z"
+      }
+    },
+    {
+      "description": "Sponsor(s) Added.",
+      "date": "2026-12-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "sponsorship"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T21:10:13Z"
+      }
     }
   ],
   "sponsorships": [
@@ -83,7 +107,7 @@
     "division_id": "ocd-division/country:us/state:tn"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-08T16:59:45Z",
+    "logs_latest_update": "2026-12-10T21:10:13Z",
     "text_extraction_latest_update": "2026-12-08T17:00:22.066074Z"
   }
 }
