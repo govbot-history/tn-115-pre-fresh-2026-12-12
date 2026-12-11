@@ -1,0 +1,60 @@
+Title: 
+Official Title: 
+Source: versions - Current Version
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+<BillNo> <Sponsor>
+SENATE BILL 15
+By Walley
+AN ACT to amend Tennessee Code Annotated, Title 8 and
+Title 49, relative to higher education.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Title 49, Chapter 7, Part 1, is amended by
+adding the following as a new section:
+(a) As used in this section, "educator" means an individual employed by an LEA
+or public charter school who is evaluated pursuant to § 49-1-302(d)(2) and who provides
+direct service to students at school sites.
+(b) Full-time educators may enroll in up to four (4) courses per academic year at
+any public institution of higher education, including the Tennessee Foreign Language
+Institute, without paying tuition, maintenance fees, student activity fees, registration fees,
+or online course fees. A course for which the waiver is granted must consist of no more
+than four (4) credit hours or one hundred twenty (120) clock hours. The waiver may be
+used for more than one (1) course at a time. Waivers of online course fees for courses
+taken through the regents online degree program are limited each year by the amount of
+funds specifically appropriated for such purpose in the general appropriations act.
+(c) Enrollment privileges may be limited or denied by the respective institution on
+an individual basis according to space availability. Educator enrollment for purposes of
+this section is on a first-come, first-served basis. A tuition-paying student must not be
+denied enrollment in a course because of an educator enrollment.
+(d) A course taken pursuant to this section is governed by the academic rules
+and regulations of the respective institution or school that offers the course.
+SB0015
+000243
+- 1 -
+
+(e) The Tennessee higher education commission may promulgate rules as
+necessary to implement this section, including rules for the allocation of appropriations
+for the implementation of this section. The rules must be promulgated in accordance
+with the Uniform Administrative Procedures Act, compiled in title 4, chapter 5.
+(f) The number of students permitted to attend classes beyond the limits
+established in this section, or in the general appropriations act for any fiscal year, must
+be discounted from the effects of the outcomes-based funding formula established by
+the Tennessee higher education commission. Any reimbursements to public institutions
+of higher education for the enrollments provided for by this section are limited to those
+funds specifically appropriated for that purpose in the general appropriations act, and
+reimbursement is limited to the amount of the assessed tuition and fees. Any
+reimbursement to the Tennessee Foreign Language Institute for an educator enrollment
+is limited to those funds specifically appropriated for the tuition and fee waiver and
+discount programs authorized by this section and §§ 8-50-114, 8-50-115, and 49-7-119.
+(g) An educator may apply the cost equivalent of the full waiver credit toward
+payment for a course that exceeds four (4) credit hours or one hundred twenty (120)
+clock hours.
+SECTION 2. For the purpose of promulgating rules, this act takes effect upon becoming
+a law, the public welfare requiring it. For all other purposes, this act takes effect July 1, 2027,
+the public welfare requiring it, and applies to the 2027-2028 academic year and each academic
+year thereafter.
+- 2 - 000243
